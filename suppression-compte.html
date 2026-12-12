@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suppression de compte — Marsel</title>
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FB5315;
+            --secondary: #004AAD;
+            --bg: #FFFFFF;
+            --surface: #F8F9FA;
+            --text: #1A1A1A;
+            --text-muted: #666666;
+            --border: #E5E7EB;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--bg); }
+
+        header {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1rem 2rem;
+            background: rgba(255,255,255,0.95); backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .logo-link { display: flex; align-items: center; text-decoration: none; }
+        .logo-link img { height: 56px; width: auto; }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 4rem 2rem 6rem;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+            color: var(--text);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin: 2.5rem 0 1rem;
+            color: var(--text);
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.75;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            margin: 0.5rem 0 1rem 1.5rem;
+        }
+        ul li {
+            font-size: 1rem;
+            line-height: 1.75;
+            color: #333;
+            margin-bottom: 0.4rem;
+        }
+
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .badge {
+            display: inline-block;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 0.5rem 1rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px dashed var(--border);
+            margin: 3rem 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="logo-link" href="/">
+        <img src="assets/logo.png" alt="Marsel">
+    </a>
+</header>
+
+<main>
+    <div class="badge">Marsel · Association ONA</div>
+
+    <h1>Suppression de compte et de données</h1>
+
+    <p>
+        Marsel, développé par l'Association ONA, ne stocke aucune donnée sur un serveur distant.
+        Votre compte (pseudo, mot de passe, contacts d'urgence, historique d'alertes) est enregistré
+        exclusivement sur votre appareil, de façon chiffrée.
+    </p>
+
+    <hr>
+
+    <h2>Pour supprimer votre compte et toutes les données associées</h2>
+    <p>
+        Désinstallez l'application Marsel depuis votre téléphone. La désinstallation efface
+        immédiatement et définitivement l'ensemble des données stockées localement :
+    </p>
+    <ul>
+        <li>Identifiants de connexion (pseudo, mot de passe chiffré)</li>
+        <li>Contacts d'urgence enregistrés</li>
+        <li>Historique des alertes et des positions associées</li>
+        <li>Enregistrements audio liés à une alerte</li>
+    </ul>
+
+    <p>
+        Aucune donnée n'est conservée par l'Association ONA après la désinstallation, car aucune
+        copie n'existe en dehors de votre appareil.
+    </p>
+
+    <hr>
+
+    <h2>Contact</h2>
+    <p>
+        Pour toute question sur vos données, contactez-nous à
+        <a href="mailto:ona.action@gmail.com">ona.action@gmail.com</a>.
+    </p>
+</main>
+
+<footer>
+    &copy; 2025 Association ONA — Marsel
+</footer>
+
+</body>
+</html>
