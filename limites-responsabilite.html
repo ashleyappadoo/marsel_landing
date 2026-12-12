@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limites de responsabilité — Marsel</title>
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FB5315;
+            --bg: #FFFFFF;
+            --surface: #F8F9FA;
+            --text: #1A1A1A;
+            --text-muted: #666666;
+            --border: #E5E7EB;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--bg); }
+        header {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1rem 2rem;
+            background: rgba(255,255,255,0.95); backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .logo-link { display: flex; align-items: center; text-decoration: none; }
+        .logo-link img { height: 56px; width: auto; }
+        main { max-width: 760px; margin: 0 auto; padding: 4rem 2rem 6rem; }
+        .meta { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .badge { display: inline-block; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.4rem 0.9rem; font-size: 0.85rem; color: var(--text-muted); }
+        .date { font-size: 0.85rem; color: var(--text-muted); font-style: italic; }
+        h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; line-height: 1.2; margin-bottom: 2rem; }
+        h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; margin: 2.5rem 0 1rem; }
+        p { font-size: 1rem; line-height: 1.75; color: #333; margin-bottom: 1rem; }
+        ul { margin: 0.5rem 0 1rem 1.5rem; }
+        ul li { font-size: 1rem; line-height: 1.75; color: #333; margin-bottom: 0.4rem; }
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        hr { border: none; border-top: 1px dashed var(--border); margin: 3rem 0; }
+        .back { display: inline-block; margin-bottom: 2rem; font-size: 0.9rem; color: var(--text-muted); }
+        .warning-box {
+            background: #FFF8F5;
+            border: 1px solid #FCDDD3;
+            border-left: 4px solid var(--primary);
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .warning-box p { margin: 0; color: #5A2A10; font-weight: 500; }
+        footer { text-align: center; padding: 2rem; font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--border); }
+        footer a { color: var(--primary); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="logo-link" href="/"><img src="assets/logo.png" alt="Marsel"></a>
+</header>
+
+<main>
+    <a class="back" href="/legal">&larr; Informations légales</a>
+
+    <div class="meta">
+        <span class="badge">Marsel · Association ONA</span>
+        <span class="date">Décembre 2025</span>
+    </div>
+
+    <h1>Limites de responsabilité</h1>
+
+    <div class="warning-box">
+        <p>⚠️ Marsel est un outil d'aide à la sécurité citoyenne. Il ne remplace en aucun cas les services d'urgence officiels (SAMU 15, Police 17, Pompiers 18, Numéro d'urgence européen 112).</p>
+    </div>
+
+    <hr>
+
+    <h2>1. Nature du service</h2>
+    <p>Marsel est une application d'entraide citoyenne développée par l'Association ONA, une organisation à but non lucratif. Le service est fourni tel quel ("as is"), sans garantie de disponibilité permanente, d'exhaustivité ou d'efficacité dans une situation d'urgence réelle.</p>
+
+    <h2>2. Ce que Marsel ne garantit pas</h2>
+    <ul>
+        <li><strong>Disponibilité réseau :</strong> Marsel dépend du réseau téléphonique ou Wi-Fi de votre appareil. En zone sans couverture, l'envoi d'alertes peut être impossible ou retardé.</li>
+        <li><strong>Réactivité des contacts :</strong> L'Association ONA ne contrôle pas la réactivité des contacts d'urgence désignés par l'utilisateur. La réception d'une alerte ne garantit pas une intervention.</li>
+        <li><strong>Précision GPS :</strong> La localisation partagée lors d'une alerte dépend de la précision du GPS de votre appareil et peut être inexacte dans certains environnements (bâtiments, zones souterraines).</li>
+        <li><strong>Continuité du réseau mesh :</strong> Le relais pair-à-pair entre appareils Marsel n'est opérationnel que si d'autres utilisateurs Marsel se trouvent à proximité et ont l'application ouverte.</li>
+        <li><strong>Résultat d'une intervention :</strong> Marsel facilite la transmission d'alertes mais n'est pas un service de secours professionnel et ne peut garantir aucun résultat.</li>
+    </ul>
+
+    <h2>3. Responsabilité de l'utilisateur</h2>
+    <p>L'utilisateur est seul responsable :</p>
+    <ul>
+        <li>De l'usage qu'il fait de l'application, y compris des alertes émises</li>
+        <li>Du choix et de la validité de ses contacts d'urgence</li>
+        <li>Du maintien de son appareil en état de fonctionnement (batterie, réseau, autorisations accordées à l'application)</li>
+        <li>De toute fausse alerte intentionnelle, qui pourrait engager sa responsabilité civile et pénale</li>
+    </ul>
+
+    <h2>4. Limitation de responsabilité de l'Association ONA</h2>
+    <p>Dans les limites autorisées par la loi française, l'Association ONA ne pourra être tenue responsable de :</p>
+    <ul>
+        <li>Tout dommage direct ou indirect résultant de l'impossibilité d'utiliser Marsel lors d'une urgence</li>
+        <li>Tout dysfonctionnement lié à l'appareil de l'utilisateur, à son réseau ou à une mise à jour du système d'exploitation</li>
+        <li>L'absence de réponse d'un contact d'urgence suite à la réception d'une alerte</li>
+        <li>Toute perte de données résultant de la désinstallation de l'application</li>
+    </ul>
+
+    <h2>5. Services d'urgence officiels</h2>
+    <p>En cas de danger immédiat pour votre vie ou celle d'autrui, contactez immédiatement les services d'urgence :</p>
+    <ul>
+        <li><strong>15</strong> — SAMU (urgences médicales)</li>
+        <li><strong>17</strong> — Police / Gendarmerie</li>
+        <li><strong>18</strong> — Pompiers</li>
+        <li><strong>112</strong> — Numéro d'urgence européen (accessible sans réseau SIM)</li>
+        <li><strong>114</strong> — Urgences pour les personnes sourdes ou malentendantes</li>
+    </ul>
+
+    <hr>
+
+    <p>Pour toute question : <a href="mailto:ona.action@gmail.com">ona.action@gmail.com</a></p>
+</main>
+
+<footer>
+    <a href="/legal">&larr; Informations légales</a> &nbsp;·&nbsp; &copy; 2026 Association ONA — Marsel
+</footer>
+
+</body>
+</html>

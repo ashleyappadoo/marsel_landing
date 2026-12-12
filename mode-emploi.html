@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mode d'emploi — Marsel</title>
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FB5315;
+            --bg: #FFFFFF;
+            --surface: #F8F9FA;
+            --text: #1A1A1A;
+            --text-muted: #666666;
+            --border: #E5E7EB;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--bg); }
+        header {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1rem 2rem;
+            background: rgba(255,255,255,0.95); backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .logo-link { display: flex; align-items: center; text-decoration: none; }
+        .logo-link img { height: 56px; width: auto; }
+        main { max-width: 760px; margin: 0 auto; padding: 4rem 2rem 6rem; }
+        .meta { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .badge { display: inline-block; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.4rem 0.9rem; font-size: 0.85rem; color: var(--text-muted); }
+        h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; line-height: 1.2; margin-bottom: 2rem; }
+        h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; margin: 2.5rem 0 1rem; }
+        p { font-size: 1rem; line-height: 1.75; color: #333; margin-bottom: 1rem; }
+        ul, ol { margin: 0.5rem 0 1rem 1.5rem; }
+        ul li, ol li { font-size: 1rem; line-height: 1.75; color: #333; margin-bottom: 0.5rem; }
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        hr { border: none; border-top: 1px dashed var(--border); margin: 3rem 0; }
+        .back { display: inline-block; margin-bottom: 2rem; font-size: 0.9rem; color: var(--text-muted); }
+
+        .step-block {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .step-num {
+            flex-shrink: 0;
+            width: 36px; height: 36px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 700; font-size: 0.95rem;
+        }
+        .step-content h3 { font-weight: 600; font-size: 1rem; margin-bottom: 0.3rem; }
+        .step-content p { margin: 0; font-size: 0.95rem; color: var(--text-muted); }
+
+        .tip {
+            background: #F0F7FF;
+            border: 1px solid #C5DCEF;
+            border-left: 4px solid #004AAD;
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+            color: #1A3A5A;
+            line-height: 1.6;
+        }
+
+        footer { text-align: center; padding: 2rem; font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--border); }
+        footer a { color: var(--primary); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="logo-link" href="/"><img src="assets/logo.png" alt="Marsel"></a>
+</header>
+
+<main>
+    <a class="back" href="/legal">&larr; Informations légales</a>
+
+    <div class="meta">
+        <span class="badge">Marsel · Association ONA</span>
+    </div>
+
+    <h1>Mode d'emploi</h1>
+    <p>Marsel est une application de sécurité citoyenne qui vous permet d'alerter vos proches et les personnes autour de vous en cas de danger, même sans réseau internet.</p>
+
+    <hr>
+
+    <h2>1. Installation et premier lancement</h2>
+
+    <div class="step-block">
+        <div class="step-num">1</div>
+        <div class="step-content">
+            <h3>Téléchargez Marsel</h3>
+            <p>Disponible sur le Google Play Store. Recherchez "Marsel" ou scannez le QR code sur la page d'accueil du site.</p>
+        </div>
+    </div>
+    <div class="step-block">
+        <div class="step-num">2</div>
+        <div class="step-content">
+            <h3>Créez votre compte local</h3>
+            <p>Choisissez un pseudo et un mot de passe. Ces informations restent uniquement sur votre appareil — aucun serveur n'est impliqué.</p>
+        </div>
+    </div>
+    <div class="step-block">
+        <div class="step-num">3</div>
+        <div class="step-content">
+            <h3>Accordez les autorisations nécessaires</h3>
+            <p>Localisation précise (pour partager votre position en cas d'alerte), microphone (facultatif, pour l'audio), et contacts (pour choisir vos contacts d'urgence).</p>
+        </div>
+    </div>
+    <div class="step-block">
+        <div class="step-num">4</div>
+        <div class="step-content">
+            <h3>Ajoutez vos contacts d'urgence</h3>
+            <p>Sélectionnez dans votre répertoire les personnes à prévenir automatiquement lors d'une alerte. Elles recevront un SMS avec votre localisation.</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <h2>2. Émettre une alerte</h2>
+
+    <p>En cas de situation de danger, appuyez sur le bouton d'alerte principal dans l'application. Marsel va alors :</p>
+    <ol>
+        <li>Envoyer un SMS à vos contacts d'urgence avec votre position GPS</li>
+        <li>Diffuser une alerte au réseau Marsel à proximité via le réseau mesh</li>
+        <li>Enregistrer un contexte audio si vous avez activé cette option</li>
+    </ol>
+
+    <div class="tip">
+        💡 <strong>Conseil :</strong> Entraînez-vous avec vos proches pour tester le fonctionnement avant d'en avoir besoin. Prévenez vos contacts d'urgence que vous utilisez Marsel.
+    </div>
+
+    <h2>3. Le réseau mesh Marsel</h2>
+
+    <p>Le réseau mesh permet à des alertes de se propager de téléphone en téléphone, même sans connexion internet, grâce au Bluetooth et au Wi-Fi Direct entre appareils Marsel à proximité.</p>
+    <ul>
+        <li>Plus il y a d'utilisateurs Marsel dans une zone, plus le réseau est dense et fiable</li>
+        <li>Une alerte peut atteindre des utilisateurs même si vous n'avez plus de signal</li>
+        <li>Les données relayées sont limitées au minimum nécessaire (position, heure, pseudonyme)</li>
+    </ul>
+
+    <h2>4. Conseils d'utilisation</h2>
+    <ul>
+        <li><strong>Gardez l'application à jour</strong> pour bénéficier des dernières améliorations de sécurité</li>
+        <li><strong>Vérifiez régulièrement vos contacts d'urgence</strong> (numéros valides, personnes disponibles)</li>
+        <li><strong>Autorisez la localisation en permanence</strong> pour que l'alerte fonctionne même en arrière-plan</li>
+        <li><strong>Chargez votre téléphone</strong> — une batterie faible peut empêcher l'envoi d'une alerte</li>
+        <li>En cas de danger immédiat, appelez toujours le <strong>112</strong> en parallèle</li>
+    </ul>
+
+    <h2>5. Supprimer votre compte</h2>
+    <p>Pour supprimer votre compte et toutes vos données, désinstallez simplement l'application. Consultez notre <a href="/suppression-compte">page dédiée à la suppression de compte</a> pour plus de détails.</p>
+
+    <hr>
+
+    <p>Des questions ? Contactez-nous à <a href="mailto:ona.action@gmail.com">ona.action@gmail.com</a></p>
+</main>
+
+<footer>
+    <a href="/legal">&larr; Informations légales</a> &nbsp;·&nbsp; &copy; 2026 Association ONA — Marsel
+</footer>
+
+</body>
+</html>
