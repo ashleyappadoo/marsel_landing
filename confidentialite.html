@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité — Marsel</title>
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FB5315;
+            --bg: #FFFFFF;
+            --surface: #F8F9FA;
+            --text: #1A1A1A;
+            --text-muted: #666666;
+            --border: #E5E7EB;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--bg); }
+
+        header {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1rem 2rem;
+            background: rgba(255,255,255,0.95); backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .logo-link { display: flex; align-items: center; text-decoration: none; }
+        .logo-link img { height: 56px; width: auto; }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 4rem 2rem 6rem;
+        }
+
+        .meta {
+            display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 0.4rem 0.9rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+        .date { font-size: 0.85rem; color: var(--text-muted); font-style: italic; }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+            color: var(--text);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin: 2.5rem 0 1rem;
+            color: var(--text);
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.75;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            margin: 0.5rem 0 1rem 1.5rem;
+        }
+        ul li {
+            font-size: 1rem;
+            line-height: 1.75;
+            color: #333;
+            margin-bottom: 0.4rem;
+        }
+
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+        th {
+            background: var(--surface);
+            padding: 0.75rem 1rem;
+            text-align: left;
+            font-weight: 600;
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+        td {
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+            vertical-align: top;
+            line-height: 1.6;
+            color: #333;
+        }
+        tr:nth-child(even) td { background: var(--surface); }
+
+        code {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 0.1em 0.4em;
+            font-size: 0.88em;
+            font-family: monospace;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px dashed var(--border);
+            margin: 3rem 0;
+        }
+
+        @media (max-width: 600px) {
+            table { display: block; overflow-x: auto; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="logo-link" href="/">
+        <img src="assets/logo.png" alt="Marsel">
+    </a>
+</header>
+
+<main>
+    <div class="meta">
+        <span class="badge">Marsel · Association ONA</span>
+        <span class="date">Dernière mise à jour : décembre 2025</span>
+    </div>
+
+    <h1>Politique de confidentialité</h1>
+
+    <p>
+        Marsel est développée par l'Association ONA (Organisation Numérique &amp; Automatisation),
+        basée à Bordeaux. Cette politique explique quelles données l'application collecte, pourquoi,
+        et comment elles sont protégées.
+    </p>
+
+    <hr>
+
+    <h2>1. Un fonctionnement sans serveur central</h2>
+    <p>
+        Marsel ne repose sur aucun compte serveur ni service d'authentification tiers (pas de
+        connexion via Google, Facebook ou autre). Votre compte est créé et stocké exclusivement
+        sur votre appareil, via un pseudo et un mot de passe local, avec une option de
+        déverrouillage biométrique.
+    </p>
+
+    <h2>2. Données collectées et pourquoi</h2>
+    <table>
+        <tr>
+            <th>Donnée</th>
+            <th>Pourquoi</th>
+            <th>Partagée ?</th>
+        </tr>
+        <tr>
+            <td>Identifiant local (pseudo)</td>
+            <td>Créer et protéger votre accès à l'application</td>
+            <td>Non</td>
+        </tr>
+        <tr>
+            <td>Position précise (GPS)</td>
+            <td>Permettre de localiser une alerte et de la transmettre aux personnes à proximité et à vos contacts d'urgence</td>
+            <td>Oui — uniquement lors d'une alerte, relayée via le réseau Marsel (Marsel Relay Network) et/ou à vos contacts d'urgence</td>
+        </tr>
+        <tr>
+            <td>Enregistrement audio</td>
+            <td>Fonction d'alerte activable manuellement par vous, pour transmettre un contexte sonore lors d'un signalement</td>
+            <td>Oui — uniquement si vous l'activez vous-même, lors d'une alerte</td>
+        </tr>
+        <tr>
+            <td>Contacts (répertoire téléphonique)</td>
+            <td>Vous permettre de choisir vos contacts d'urgence à prévenir</td>
+            <td>Non — le numéro sélectionné est utilisé localement pour l'envoi d'un SMS, sans transmission à un tiers</td>
+        </tr>
+    </table>
+
+    <h2>3. Comment vos données sont protégées</h2>
+    <p>
+        Les données sensibles (identifiants, contacts, profil, historique d'alertes) sont chiffrées
+        sur votre appareil (AES-256-GCM) à l'aide d'une clé stockée dans l'Android Keystore, non
+        exportable. L'application ne réalise pas de sauvegarde automatique de ces données
+        (<code>allowBackup</code> désactivé).
+    </p>
+
+    <h2>4. Ce que nous ne faisons pas</h2>
+    <ul>
+        <li>Nous ne vendons aucune donnée à des tiers.</li>
+        <li>Nous n'affichons aucune publicité dans l'application.</li>
+        <li>Nous n'utilisons aucun outil d'analyse ou de tracking tiers.</li>
+        <li>Nous ne partageons pas votre identité réelle avec les autres utilisateurs du réseau Marsel : seul un pseudonyme est visible, votre nom réel n'étant communiqué qu'à vos propres contacts d'urgence.</li>
+    </ul>
+
+    <h2>5. Vos droits et la suppression de vos données</h2>
+    <p>
+        Vos données étant stockées exclusivement sur votre appareil, vous en gardez le contrôle
+        total. Pour supprimer l'ensemble de vos données, consultez notre page dédiée :
+        <a href="https://www.marselapp.com/suppression-compte">www.marselapp.com/suppression-compte</a>.
+    </p>
+    <p>
+        Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression
+        de vos données. Comme ces données ne sont pas stockées sur nos serveurs, ces droits
+        s'exercent directement depuis votre appareil (paramètres de l'application, désinstallation).
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+        Pour toute question relative à cette politique de confidentialité, contactez l'Association ONA à
+        <a href="mailto:ona.action@gmail.com">ona.action@gmail.com</a>.
+    </p>
+
+    <h2>7. Modifications de cette politique</h2>
+    <p>
+        Cette politique peut être mise à jour au fil de l'évolution de l'application, notamment
+        avec l'ajout de nouvelles fonctionnalités (ex. relais réseau en arrière-plan). La date de
+        dernière mise à jour est indiquée en haut de cette page.
+    </p>
+</main>
+
+<footer>
+    &copy; 2025 Association ONA — Marsel
+</footer>
+
+</body>
+</html>
